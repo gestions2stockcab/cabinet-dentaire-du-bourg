@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 690,
+ "count": 693,
  "reviews": [
   {
    "rating": 5,
@@ -74,13 +74,6 @@
   },
   {
    "rating": 5,
-   "text": "Génial ! Enfin un centre qui regroupe tous les points positifs ! Super accueil, prise en consultation très rapidement, et le Dr Benchetrit a été adorable, elle prend le temps d’expliquer étape par étape ce qu’elle fait et donne de super conseils ! Et pour finir le lieu est très propre 😊",
-   "author": "Alizée Grena",
-   "date": "2026-09-15T13:18:03.893172Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Accueil souriant et à l’écoute\nDR Benchetrit est une personne douce qui prend le temps d’expliquer et qui vous rassure",
    "author": "CATEHERINE THOREL",
    "date": "2026-06-22T18:54:21.342255Z",
@@ -108,7 +101,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-01T06:05:26+00:00",
+ "updatedAt": "2026-12-02T03:31:05+00:00",
  "ortho": [],
  "paro": [
   {

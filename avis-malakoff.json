@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 693,
+ "count": 695,
  "reviews": [
   {
    "rating": 5,
@@ -74,13 +74,6 @@
   },
   {
    "rating": 5,
-   "text": "Accueil souriant et à l’écoute\nDR Benchetrit est une personne douce qui prend le temps d’expliquer et qui vous rassure",
-   "author": "CATEHERINE THOREL",
-   "date": "2026-06-22T18:54:21.342255Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Centre très agréable et très bien accueilli, les dentistes très attentionné, je recommande.",
    "author": "Patricia Bourquin",
    "date": "2026-06-10T09:20:33.274313Z",
@@ -101,7 +94,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-02T03:31:05+00:00",
+ "updatedAt": "2026-12-03T03:04:42+00:00",
  "ortho": [],
  "paro": [
   {

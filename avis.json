@@ -1,7 +1,13 @@
 {
  "rating": 4.9,
- "count": 447,
+ "count": 448,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "Une excellente soins très compréhensible en vers des enfants",
+   "author": "nurten yesilbas",
+   "date": "2026-12-02T14:34:58.087047Z"
+  },
   {
    "rating": 5,
    "text": "Toujours satisfaite une équipe au top .\nTres bienveillant,  simple il explique bien très respectueux avec ses collègues.\nJe recommande ainsi que Carole qui est une super assistante. MERCI pour rendre ce rendez vous toujours redouté agréable.",
@@ -31,13 +37,7 @@
    "text": "Très bon accueil pour mon détartrage et mon bilan avec le Dr Ruben Dray. Tout s’est très bien passé, le Dr Dray est professionnel et à l’écoute. Les assistantes sont au top, très gentilles et souriantes. Je recommande !",
    "author": "Nowno Tbt",
    "date": "2026-10-06T12:02:35.855400Z"
-  },
-  {
-   "rating": 5,
-   "text": "Dentiste sympathique et efficace.  Toujours à l'heure et rapide dans ses soins.",
-   "author": "Odile EDA1963",
-   "date": "2026-09-22T16:36:07.718726Z"
   }
  ],
- "updatedAt": "2026-12-02T03:31:04+00:00"
+ "updatedAt": "2026-12-03T03:04:41+00:00"
 }

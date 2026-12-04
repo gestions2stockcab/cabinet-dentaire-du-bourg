@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 695,
+ "count": 698,
  "reviews": [
   {
    "rating": 5,
@@ -67,13 +67,6 @@
   },
   {
    "rating": 5,
-   "text": "Accueil très sympathique, pas d'attente et suivi professionnel, comme d'habitude.",
-   "author": "Heloise de Castelnau",
-   "date": "2026-09-25T11:53:52.467904Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Centre très agréable et très bien accueilli, les dentistes très attentionné, je recommande.",
    "author": "Patricia Bourquin",
    "date": "2026-06-10T09:20:33.274313Z",
@@ -94,7 +87,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-03T03:04:42+00:00",
+ "updatedAt": "2026-12-04T04:47:11+00:00",
  "ortho": [],
  "paro": [
   {

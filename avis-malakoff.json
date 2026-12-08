@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 699,
+ "count": 700,
  "reviews": [
   {
    "rating": 5,
@@ -85,9 +85,16 @@
    "author": "pannetier yann",
    "date": "2024-04-08T16:42:34.219640Z",
    "authorUrl": null
+  },
+  {
+   "rating": 5,
+   "text": "Accueil agréable, peu d'attente, équipe jeune et dynamique\nSoins de qualité",
+   "author": "GRISET Béatrice",
+   "date": "2023-03-07T16:27:41.199027Z",
+   "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-08T11:15:19+00:00",
+ "updatedAt": "2026-12-08T23:46:08+00:00",
  "ortho": [],
  "paro": [
   {

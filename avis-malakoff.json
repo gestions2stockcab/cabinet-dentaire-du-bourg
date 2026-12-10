@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 701,
+ "count": 703,
  "reviews": [
   {
    "rating": 5,
@@ -53,20 +53,6 @@
   },
   {
    "rating": 5,
-   "text": "La Dr Berdah est la meilleure dentiste ! Merci pour votre efficacité et votre professionnalisme",
-   "author": "Margaux Lamouille-André",
-   "date": "2026-10-09T10:34:44.045899Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
-   "text": "J'ai commencé à me rendre dans cet espace dentaire il y a 3 ans, alors enceinte. Je m'y rends depuis chaque année pour un contrôle. J'apprécie la prise de rdv, facile sur Doctolib avec beaucoup de créneaux. Les locaux sont propres et agréables, les dentistes compétentes. Seul bémol, commun à tous les cabinets dentaires que j'ai testé près de Paris, on vous fera une radio avant même la première consultation. Dommage que les dentistes ne puissent pas plus souvent transmettre les radios des patients lors d'un changement de médecin.",
-   "author": "Enna Claire",
-   "date": "2026-10-02T14:36:57.234967Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Centre très agréable et très bien accueilli, les dentistes très attentionné, je recommande.",
    "author": "Patricia Bourquin",
    "date": "2026-06-10T09:20:33.274313Z",
@@ -101,7 +87,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-10T03:36:45+00:00",
+ "updatedAt": "2026-12-10T18:53:44+00:00",
  "ortho": [],
  "paro": [
   {

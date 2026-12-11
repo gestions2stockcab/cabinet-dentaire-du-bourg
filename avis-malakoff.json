@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 703,
+ "count": 704,
  "reviews": [
   {
    "rating": 5,
@@ -46,13 +46,6 @@
   },
   {
    "rating": 5,
-   "text": "Je recommande le Dr Benchetrit.\nTrès accueillante, professionnelle.\nMon extraction de ma dent de sagesse s’est très bien passée",
-   "author": "Angele Alemdjrodo",
-   "date": "2026-10-11T18:34:56.070134Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Centre très agréable et très bien accueilli, les dentistes très attentionné, je recommande.",
    "author": "Patricia Bourquin",
    "date": "2026-06-10T09:20:33.274313Z",
@@ -87,7 +80,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-10T18:53:44+00:00",
+ "updatedAt": "2026-12-11T11:08:37+00:00",
  "ortho": [],
  "paro": [
   {

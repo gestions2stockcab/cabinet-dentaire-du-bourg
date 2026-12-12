@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 704,
+ "count": 705,
  "reviews": [
   {
    "rating": 5,
@@ -39,13 +39,6 @@
   },
   {
    "rating": 5,
-   "text": "Très beau centre dentaire propre, lumineux et compétent.\nExplications détaillées pour une intervention.\nRendez-vous à l'heure.",
-   "author": "PASCAL MATHIEU",
-   "date": "2026-10-12T12:28:13.252122Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Centre très agréable et très bien accueilli, les dentistes très attentionné, je recommande.",
    "author": "Patricia Bourquin",
    "date": "2026-06-10T09:20:33.274313Z",
@@ -80,7 +73,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-11T11:08:37+00:00",
+ "updatedAt": "2026-12-12T06:07:32+00:00",
  "ortho": [],
  "paro": [
   {

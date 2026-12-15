@@ -1,6 +1,6 @@
 {
  "rating": 4.8,
- "count": 705,
+ "count": 706,
  "reviews": [
   {
    "rating": 5,
@@ -28,13 +28,6 @@
    "text": "Accueil agreable, locaux propres, et dentiste tres agreable et expliquant la suite du traitement",
    "author": "Claudia Doucet",
    "date": "2026-10-28T08:19:58.796488Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
-   "text": "Le Dr Berdah est très professionnel, à l’écoute et de bon conseil. L’accueil s’est également très bien déroulé. Le cabinet est très propre.",
-   "author": "Marine Farietti",
-   "date": "2026-10-13T08:19:23.915870Z",
    "authorUrl": null
   },
   {
@@ -73,7 +66,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-15T02:38:14+00:00",
+ "updatedAt": "2026-12-15T23:47:03+00:00",
  "ortho": [],
  "paro": [
   {

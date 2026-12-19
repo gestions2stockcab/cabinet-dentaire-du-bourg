@@ -1,7 +1,14 @@
 {
  "rating": 4.8,
- "count": 708,
+ "count": 709,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "cabinet dentaire organisé sérieux et Efficace. je recommande .",
+   "author": "eric vignaux",
+   "date": "2026-12-19T09:54:52.357874Z",
+   "authorUrl": null
+  },
   {
    "rating": 5,
    "text": "J’ai consulté la semaine dernière avec Docteur Kames pour un détartrage et tout s’est parfaitement bien passé. Malgré son jeune âge, on sent tout de suite le professionnalisme : il est à l’écoute, sérieux et rassurant, et il explique chaque geste avant de le faire. Le détartrage a été réalisé avec douceur et précision, sans aucune gêne. Le cabinet est propre et l’accueil agréable. Merci !",
@@ -66,7 +73,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-19T09:37:16+00:00",
+ "updatedAt": "2026-12-19T15:10:27+00:00",
  "ortho": [],
  "paro": [
   {

@@ -4,6 +4,12 @@
  "reviews": [
   {
    "rating": 5,
+   "text": "Je viens d'avoir mon 1er RDV pour mon fils avec le Dr Dray. Tout d'abord accueil vraiment agréable (merci Carole), le centre est agréable, propre, lumineux. Le Dr Dray est très agréable, il explique bien les choses. Merci.",
+   "author": "Sandrine Cormontagne",
+   "date": "2026-12-22T18:10:24.177714Z"
+  },
+  {
+   "rating": 5,
    "text": "Une excellente soins très compréhensible en vers des enfants",
    "author": "nurten yesilbas",
    "date": "2026-12-02T14:34:58.087047Z"
@@ -31,13 +37,7 @@
    "text": "Très bon accueil. Merci à elles !\nLe Dr , agréable et très à l’écoute, réassure énormément pendant les soins.",
    "author": "Lili DSD",
    "date": "2026-10-08T10:47:26.416218Z"
-  },
-  {
-   "rating": 5,
-   "text": "Très bon accueil pour mon détartrage et mon bilan avec le Dr Ruben Dray. Tout s’est très bien passé, le Dr Dray est professionnel et à l’écoute. Les assistantes sont au top, très gentilles et souriantes. Je recommande !",
-   "author": "Nowno Tbt",
-   "date": "2026-10-06T12:02:35.855400Z"
   }
  ],
- "updatedAt": "2026-12-22T19:36:54+00:00"
+ "updatedAt": "2026-12-23T01:43:27+00:00"
 }

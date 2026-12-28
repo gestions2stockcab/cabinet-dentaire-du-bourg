@@ -1,6 +1,6 @@
 {
  "rating": 4.7,
- "count": 711,
+ "count": 712,
  "reviews": [
   {
    "rating": 5,
@@ -46,13 +46,6 @@
   },
   {
    "rating": 5,
-   "text": "Accueil top, toujours à l'écoute de votre demande et avec le sourire.\nLes professionnels de santé sont bienveillants et très compétents, ils prennent de le temps de vous expliquer les soins dont on a besoin et essayent toujours de faire au mieux pour nous et prennent en compte les contraintes financières que cela représente.",
-   "author": "Veronique Hillaire",
-   "date": "2024-05-23T18:57:03.971896Z",
-   "authorUrl": null
-  },
-  {
-   "rating": 5,
    "text": "Accueil parfait soin rien à dire médecin soigneur dans les soins matériels à la pointe de la technologie je recommande",
    "author": "pannetier yann",
    "date": "2024-04-08T16:42:34.219640Z",
@@ -73,7 +66,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-28T12:23:35+00:00",
+ "updatedAt": "2026-12-28T22:57:12+00:00",
  "ortho": [],
  "paro": [
   {

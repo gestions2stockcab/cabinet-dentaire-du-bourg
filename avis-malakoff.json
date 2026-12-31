@@ -1,7 +1,14 @@
 {
  "rating": 4.7,
- "count": 713,
+ "count": 714,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "Une bonne prise en main pour un 1er rdv, avec des explications claires et précises.",
+   "author": "Fred Bianco-Levrin",
+   "date": "2026-12-31T15:55:25.661987Z",
+   "authorUrl": null
+  },
   {
    "rating": 5,
    "text": "cabinet dentaire organisé sérieux et Efficace. je recommande .",
@@ -59,7 +66,7 @@
    "authorUrl": null
   }
  ],
- "updatedAt": "2026-12-31T07:17:35+00:00",
+ "updatedAt": "2026-12-31T17:29:30+00:00",
  "ortho": [],
  "paro": [
   {
